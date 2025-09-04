@@ -201,6 +201,198 @@ function App(){
 
       </section>
 
+      {/* fifth section */}
+      <section className="price-box">
+        <div className="price-container">
+
+          <div className="pb_heading">
+            <div className="pb_h">  <h2> 🚀 Our Exciting Learning Tracks! </h2>  </div>
+          </div>
+
+          <div className="price-row">
+
+            <div className="p-box1">
+              <div className="starter-pricing-card">
+
+                <div className="p-b1-header"> 
+                  <h2> STARTER </h2>
+                </div>
+
+                <div className="p-b1-content">
+                  <h3> BASIC </h3>
+                  <h4> 50 CLASSES </h4>
+                  <h5> (+25 ACTIVITY CLASSES) </h5>
+                  <ul>
+                    <li> Speaking with Clarity & Expression </li>
+                    <li> Overcoming Stage Fear </li>
+                    <li> Storytelling & Creative Expression </li>
+                    <li> Body Language & Eye Contact </li>
+                    <li> Active Listening & Conversation Basics </li>
+                    <li> Icebreaker Games & Interactive Speaking Activities </li>
+                    <li> Expressing Emotions & Thoughts Clearly </li>
+                    <li> Impromptu Speaking & Quick Thinking </li>
+                    <li> Introducing Debate & Group Discussions </li>
+                  </ul>
+                </div>
+
+                <div className="price">
+                   <p> $1199 </p>
+                </div>
+
+                <div className="buy-btn">
+                  <button type="button"> BUY NOW </button>
+                </div>
+
+              </div>
+            </div>
+
+            <div className="p-box2">
+              <div className="advanced-pricing-card">
+
+                <div className="p-b2-header"> 
+                  <h2> ADVANCED </h2>
+                </div>
+
+                <div className="p-b2-content">
+                  <h3> PREMIUM </h3>
+                  <h4> 75 CLASSES </h4>
+                  <h5> (+35 ACTIVITY CLASSES) </h5>
+                  <ul>
+                    <li> TED-Style Speaking & Storytelling Mastery </li>
+                    <li> Leadership Communication & Persuasion Techniques </li>
+                    <li> Debating & Panel Discussions </li>
+                    <li> Negotiation & Conflict Resolution </li>
+                    <li> Personal Branding & Public Image </li>
+                    <li> AI-Assisted Speech Analysis </li>
+                    <li> Emotional Intelligence & High-Impact Conversations </li>
+                    <li> Mastering the Art of Persuasive Speech </li>
+                    <li> Hosting & Anchoring Skills </li>
+                  </ul>
+                </div>
+
+                <div className="price">
+                   <p> $1499 </p>
+                </div>
+
+                <div className="buy-btn">
+                  <button type="button"> BUY NOW </button>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      {/* Sixth Section */}
+      <section className="certificate">
+        <div className="cert_container">
+
+          <div className="cert_heading">
+            <div className="cert_h">  <h2> 🎓 Get Certified!</h2>  </div>
+          </div>
+
+          <div className="cert_row">
+            <div className="cert_img">
+              <div className="img"> </div>  
+            </div>
+            <div className="cert_content">
+              <div className="cert_c"> <p> Get Certified for your future endeavors </p> </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* seventh section */}
+      <section className="q_about">
+        <div className="container">
+          <div className="q_heading">
+            <div className="q_h">  <h2> Why Choose Public Speaking </h2>  </div>
+          </div>
+          <div className="q_row">
+
+            <div className="q_row_c1">
+              <div className="q_c1">
+                <div className="q_c1_img"></div>
+                <div className="q_c1_content">
+                  <div className="c1_content_heading"><h2> HOLISTIC APPROACH </h2> </div>
+                  <div className="c1_content_text"><p> Our programs blend the timeless wisdom of ancient Indian rhetoric with modern teaching methodologies, ensuring a well-rounded learning experience.</p> </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="q_row_c2">
+              <div className="q_c2">
+                <div className="q_c2_img"></div>
+                <div className="q_c2_content">
+                  <div className="c2_content_heading"><h2> EXPERT INSTRUCTORS </h2> </div>
+                  <div className="c2_content_text"> <p> Learn from seasoned educators and industry professionals committed to fostering your growth, confidence, and communication mastery. </p></div>
+                </div>
+              </div>
+            </div>
+
+            <div className="q_row_c3">
+              <div className="q_c3">
+                <div className="q_c3_img"></div>
+                <div className="q_c3_content">
+                  <div className="c3_content_heading"> <h2> GLOBAL REACH </h2> </div>
+                  <div className="c3_content_text"><p> Our programs are designed for a worldwide audience, enabling learners from different countries to develop strong communication and leadership skills.</p> </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="q_row_c4">
+              <div className="q_c4">
+                <div className="q_c4_img"></div>
+                <div className="q_c4_content">
+                  <div className="c4_content_heading"> <h2> INTERACTIVE ENVIRONMENT </h2></div>
+                  <div className="c4_content_text"> <p> Immerse yourself in an engaging, supportive, and activity-driven learning space that encourages participation, creativity, and continuous improvement.</p> </div>
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+
+          <div className="trial_class">
+            <div className="tc_text">
+               <p> Join our Public Speaking Excellence course today and watch your child transform into a confident, articulate, and persuasive speaker! </p> 
+            </div>
+            <div className="tc_button"> 
+              <button type="button"> Free Trial Class </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Eighth section */}
+      <section className="expert">
+        <div className="exp_container">
+
+          <div className="ex_heading">
+            <h2> Our Certified Experts </h2>
+          </div>
+
+          <div className="ex_row">
+          <div className="ex_text">
+            <p> Get Certified Personality Development Trainers For Your Kids </p>
+          </div>
+          <div className="ex_img">
+            <div className="ex1_img"></div>
+            <div className="ex2_img"></div>
+            <div className="ex3_img"></div>
+            <div className="ex4_img"></div>
+            <div className="ex5_img"></div>
+            <div className="ex6_img"></div>
+          </div>
+          </div>
+
+        </div>
+      </section>
+
     </div>
 
   );
